@@ -17,7 +17,9 @@
 ```
 
 ```ts
-import {AngularMyDatePickerDirective, IAngularMyDpOptions, IMyDateModel} from 'angular-mydatepicker';
+import {AngularMyDatePickerDirective, 
+        IAngularMyDpOptions, 
+        IMyDateModel} from 'angular-mydatepicker';
 
 export class MyApp {
     @ViewChild('dp') mydp: AngularMyDatePickerDirective;
