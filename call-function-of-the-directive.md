@@ -32,9 +32,15 @@ export class MyApp {
 
     constructor() {}
 
-    // call function of the directive from code
+    // call the clearDate() function of the directive
     clearDate(): void {
         this.mydp.clearDate();
+    }
+
+    // call the isDateValid() function of the directive
+    checkDateValidity(): void {
+        let valid: boolean = this.mydp.isDateValid();
+        console.log('Valid date in the input box: ', valid);
     }
 }
 ```
