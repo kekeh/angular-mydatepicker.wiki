@@ -1,0 +1,33 @@
+```html
+<input angular-mydatepicker [(ngModel)]="model" [options]="myDatePickerOptions" 
+    #dp="angular-mydatepicker">
+```
+
+```ts
+import {IAngularMyDpOptions} from 'angular-mydatepicker';
+
+export class MyApp {
+    myDatePickerOptions: IAngularMyDpOptions = {
+        dateFormat: 'dd.mm.yyyy',
+        dateRange: true
+    }
+
+    constructor() {}
+
+    changeDateFormatDynamically(): void {
+        let copyOfOptions: IAngularMyDpOptions = this.getCopyOfOptions();
+        copyOfOptions.dateFormat = 'yyyy-mm-dd';
+        this.myDatePickerOptions = copyOfOptions;
+    }
+
+    changeDatePickerModeDynamically(): void {
+        let copyOfOptions: IAngularMyDpOptions = this.getCopyOfOptions();
+        copyOfOptions.dateRange = false;
+        this.myDatePickerOptions = copyOfOptions;
+    }
+
+    getCopyOfOptions(): IAngularMyDpOptions {
+        return JSON.parse(JSON.stringify(this.myDatePickerOptions));
+    }
+}
+```
