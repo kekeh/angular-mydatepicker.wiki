@@ -16,7 +16,7 @@ export class MyApp {
 
     // Calling this function set disableSince value to tomorrow
     disableSince() {
-        let d: date = new Date();
+        let d: Date = new Date();
         d.setDate(d.getDate() + 1);
         let copy: IAngularMyDpOptions = this.getCopyOfOptions();
         copy.disableSince = {year: d.getFullYear(), 
