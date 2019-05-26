@@ -17,9 +17,11 @@
 ```
 
 ```ts
-import {IAngularMyDpOptions, IMyDateModel} from 'angular-mydatepicker';
+import {AngularMyDatePickerDirective, IAngularMyDpOptions, IMyDateModel} from 'angular-mydatepicker';
 
 export class MyApp {
+    @ViewChild('dp') ngxdp: AngularMyDatePickerDirective;
+
     myDatePickerOptions: IAngularMyDpOptions = {
         // options here...
     }
@@ -27,5 +29,10 @@ export class MyApp {
     model: IMyDateModel = null;
 
     constructor() {}
+
+    // call function of the directive from code
+    clearDate(): void {
+        this.ngxdp.clearDate();
+    }
 }
 ```
