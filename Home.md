@@ -1,6 +1,6 @@
-Welcome to the angular-mydatepicker wiki!
+#Welcome to the angular-mydatepicker wiki!
 
-# attributes
+## attributes
 
 * [locale](https://github.com/kekeh/angular-mydatepicker/wiki/locale-attribute)
 * [defaultMonth](https://github.com/kekeh/angular-mydatepicker/wiki/defaultMonth-attribute)
