@@ -1,4 +1,4 @@
-Welcome to the angular-mydatepicker wiki. This wiki contains code examples.
+Welcome to the __angular-mydatepicker__ wiki. This wiki contains code examples.
 
 ## attributes
 
