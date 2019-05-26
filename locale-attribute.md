@@ -11,6 +11,7 @@ export class MyApp {
         // options here...
     }
 
+    // set default locale 'ja'
     locale: string = 'ja';
 
     constructor() {}
