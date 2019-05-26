@@ -18,3 +18,6 @@ Welcome to the __angular-mydatepicker__ wiki. This wiki contains code examples.
 
 * [call function of the directive](https://github.com/kekeh/angular-mydatepicker/wiki/call-function-of-the-directive)
 * [take component into use](https://github.com/kekeh/angular-mydatepicker/wiki/take-component-into-use)
+* [disable until yesterday](https://github.com/kekeh/angular-mydatepicker/wiki/disable-until-yesterday)
+* [disable since tomorrow](https://github.com/kekeh/angular-mydatepicker/wiki/disable-since-tomorrow)
+
