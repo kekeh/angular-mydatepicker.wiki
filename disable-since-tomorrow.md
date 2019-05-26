@@ -18,7 +18,7 @@ export class MyApp {
     disableSince() {
         let d: date = new Date();
         d.setDate(d.getDate() + 1);
-        let copy = this.getCopyOfOptions();
+        let copy: IAngularMyDpOptions = this.getCopyOfOptions();
         copy.disableSince = {year: d.getFullYear(), 
                              month: d.getMonth() + 1, 
                              day: d.getDate()};
