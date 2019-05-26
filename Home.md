@@ -17,3 +17,4 @@ Welcome to the angular-mydatepicker wiki. This wiki contains code examples.
 ## other
 
 * [call function of the directive](https://github.com/kekeh/angular-mydatepicker/wiki/call-function-of-the-directive)
+* [take component into use](https://github.com/kekeh/angular-mydatepicker/wiki/take-component-into-use)
