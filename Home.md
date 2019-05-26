@@ -8,4 +8,8 @@ Welcome to the angular-mydatepicker wiki!
 
 ## callbacks
 
-TBD
+* [dateChanged](https://github.com/kekeh/angular-mydatepicker/wiki/dateChanged-callback)
+* [inputFieldChanged](https://github.com/kekeh/angular-mydatepicker/wiki/inputFieldChanged-callback)
+* [calendarViewChanged](https://github.com/kekeh/angular-mydatepicker/wiki/calendarViewChanged-callback)
+* [calendarToggle](https://github.com/kekeh/angular-mydatepicker/wiki/calendarToggle-callback)
+* [rangeDateSelection](https://github.com/kekeh/angular-mydatepicker/wiki/rangeDateSelection-callback)
