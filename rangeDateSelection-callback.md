@@ -8,7 +8,8 @@ import {IAngularMyDpOptions, IMyRangeDateSelection} from 'angular-mydatepicker';
 
 export class MyApp {
     myDatePickerOptions: IAngularMyDpOptions = {
-        // options here...
+        dateRange: true
+        // other options here...
     }
 
     constructor() {}
