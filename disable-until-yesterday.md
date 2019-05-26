@@ -16,9 +16,9 @@ export class MyApp {
 
     // Calling this function set disableUntil value to yesterday
     disableUntil() {
-        let d: date = new Date();
+        let d: Date = new Date();
         d.setDate(d.getDate() - 1);
-        let copy = this.getCopyOfOptions();
+        let copy: IAngularMyDpOptions = this.getCopyOfOptions();
         copy.disableUntil = {year: d.getFullYear(), 
                              month: d.getMonth() + 1, 
                              day: d.getDate()};
