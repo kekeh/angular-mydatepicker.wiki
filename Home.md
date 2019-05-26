@@ -1,4 +1,4 @@
-#Welcome to the angular-mydatepicker wiki!
+Welcome to the angular-mydatepicker wiki!
 
 ## attributes
 
