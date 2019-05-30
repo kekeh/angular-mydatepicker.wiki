@@ -8,6 +8,9 @@ import {IAngularMyDpOptions} from 'angular-mydatepicker';
 
 export class MyApp {
 
+    /*
+    Change color of the navigate buttons to red.
+    */
     myDatePickerOptions: IAngularMyDpOptions = {
         stylesData:
         {
