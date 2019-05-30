@@ -16,8 +16,7 @@ export class MyApp {
     */
 
     myDatePickerOptions1: IAngularMyDpOptions = {
-        stylesData:
-        {
+        stylesData: {
             selector: 'dp1',  // unique class selector string
             styles: `
                 .dp1 .myDpIconLeftArrow,  // above unique class selector is also added to each rule
@@ -30,8 +29,7 @@ export class MyApp {
     }
 
     myDatePickerOptions2: IAngularMyDpOptions = {
-        stylesData:
-        {
+        stylesData: {
             selector: 'dp2',  // unique class selector string
             styles: `
                 .dp2 .myDpIconLeftArrow,   // above unique class selector is also added to each rule
