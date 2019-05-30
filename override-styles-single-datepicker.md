@@ -12,8 +12,7 @@ export class MyApp {
     Change color of the navigate buttons to red.
     */
     myDatePickerOptions: IAngularMyDpOptions = {
-        stylesData:
-        {
+        stylesData: {
             styles: `
                 .myDpIconLeftArrow,
                 .myDpIconRightArrow {
