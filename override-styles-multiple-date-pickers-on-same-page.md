@@ -20,7 +20,7 @@ export class MyApp {
         {
             selector: 'dp1',  // unique class selector string
             styles: `
-                .dp1 .myDpIconLeftArrow,  // above unique class selector is also added to every rule
+                .dp1 .myDpIconLeftArrow,  // above unique class selector is also added to each rule
                 .dp1 .myDpIconRightArrow {
                     color: red;
                 }  
@@ -34,7 +34,7 @@ export class MyApp {
         {
             selector: 'dp2',  // unique class selector string
             styles: `
-                .dp2 .myDpIconLeftArrow,   // above unique class selector is also added to every rule
+                .dp2 .myDpIconLeftArrow,   // above unique class selector is also added to each rule
                 .dp2 .myDpIconRightArrow {
                     color: blue;
                 }  
