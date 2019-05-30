@@ -20,4 +20,5 @@ Welcome to the __angular-mydatepicker__ wiki. This wiki contains code examples.
 * [take component into use](https://github.com/kekeh/angular-mydatepicker/wiki/take-component-into-use)
 * [disable until yesterday](https://github.com/kekeh/angular-mydatepicker/wiki/disable-until-yesterday)
 * [disable since tomorrow](https://github.com/kekeh/angular-mydatepicker/wiki/disable-since-tomorrow)
-
+* [override styles single datepicker](https://github.com/kekeh/angular-mydatepicker/wiki/override-styles-single-datepicker)
+* [override styles multiple date pickers on same page](https://github.com/kekeh/angular-mydatepicker/wiki/override-styles-multiple-date-pickers-on-same-page)
