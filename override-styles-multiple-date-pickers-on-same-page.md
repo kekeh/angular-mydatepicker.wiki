@@ -12,7 +12,7 @@ import {IAngularMyDpOptions} from 'angular-mydatepicker';
 export class MyApp {
 
     /*
-    It is possible to set own styles to each datepicker as follows.
+    It is possible to set unique styles to each datepicker as follows.
     */
 
     myDatePickerOptions1: IAngularMyDpOptions = {
