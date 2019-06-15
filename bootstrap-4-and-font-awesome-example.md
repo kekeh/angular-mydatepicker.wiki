@@ -2,6 +2,7 @@ This example uses __bootstrap 4__ and __font awesome__ but it is possible use co
 
 This code is in action [here](https://kekeh.github.io/angular-mydatepicker/) (first datepicker on the page).
 ```html
+<!-- add the following snippet inside your template -->
 <div class="input-group">
   <!-- input box -->
   <input class="form-control" name="mydate" placeholder="Select a date" 
