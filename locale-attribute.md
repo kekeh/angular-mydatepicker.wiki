@@ -11,11 +11,12 @@ export class MyApp {
         // options here...
     }
 
-    // set default locale 'ja'
+    // set default locale 'ja' (Japanese)
     locale: string = 'ja';
 
     constructor() {}
-
+    
+    // calling this method change locale to russian
     changeLocaleDynamically(): void {
         this.locale = 'ru';
     }
