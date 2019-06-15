@@ -1,7 +1,8 @@
 ```html
 <div class="input-group">
-  <input class="form-control" placeholder="Select a date" angular-mydatepicker name="mydate"
-         [(ngModel)]="model" [options]="myDpOptions" #dp="angular-mydatepicker" 
+  <input class="form-control" name="mydate" placeholder="Select a date" 
+         angular-mydatepicker #dp="angular-mydatepicker" 
+         [(ngModel)]="model" [options]="myDpOptions" 
          (dateChanged)="onDateChanged($event)"/>
   <div class="input-group-append">
     <button type="button" class="btn btn-secondary" (click)="dp.clearDate()">
