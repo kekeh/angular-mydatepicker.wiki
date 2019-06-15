@@ -16,7 +16,7 @@ export class MyApp {
 
     constructor() {}
     
-    // calling this method change locale to russian
+    // calling this method change locale (Russian)
     changeLocaleDynamically(): void {
         this.locale = 'ru';
     }
