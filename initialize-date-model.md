@@ -19,12 +19,7 @@ export class MyTestApp {
   };
 
   myDateInit: boolean = true;
-
-  // Initialized to specific date (14.05.2019) with IMyDate object
-  model: IMyDateModel = {isRange: false, singleDate: {date: { year: 2019, month: 5, day: 14 }}};
-
-  // Initialized to today
-  model: IMyDateModel = {isRange: false, singleDate: {jsDate: new Date()}};
+  model: IMyDateModel = null;
 
   constructor() { }
 
