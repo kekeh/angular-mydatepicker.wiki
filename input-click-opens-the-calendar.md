@@ -1,7 +1,29 @@
-Input box click opens the calendar. Input box has own style and the __div__ parent element have to be __position: relative__ style in order the calendar open the right position.
+Input box click opens the calendar.
 ```html
-<style>
-  .input-box-container {
+<div class="input-box-container">
+  <input class="input-box" placeholder="Click to select a date" 
+    angular-mydatepicker name="mydate" (click)="dp.toggleCalendar()" 
+    [(ngModel)]="model" [options]="myDpOptions"
+    #dp="angular-mydatepicker"/>
+</div>
+```
+
+```ts
+import {IAngularMyDpOptions, IMyDateModel} from 'angular-mydatepicker';
+// other imports are here...
+
+export class MyTestApp {
+  myDpOptions: IAngularMyDpOptions = {
+    dateRange: false,
+    dateFormat: 'dd.mm.yyyy'
+    // other options are here...
+  };
+
+  model: IMyDateModel = null;
+
+  constructor() { }
+}
+```
     position: relative;
   }
   .input-box {
