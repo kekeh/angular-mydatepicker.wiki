@@ -1,20 +1,26 @@
 This example uses __bootstrap 4__ and __font awesome__ but it is possible use component also without them.
 ```html
 <div class="input-group">
+  <!-- input box -->
   <input class="form-control" name="mydate" placeholder="Select a date" 
          angular-mydatepicker #dp="angular-mydatepicker" 
          [(ngModel)]="model" [options]="myDpOptions" 
          (dateChanged)="onDateChanged($event)"/>
+
+  <!-- clear date button -->
   <div class="input-group-append">
     <button type="button" class="btn btn-secondary" (click)="dp.clearDate()">
       <i class="fa fa-close"></i>
     </button>
   </div>
+
+  <!-- toggle calendar button -->
   <div class="input-group-append">
     <button type="button" class="btn btn-secondary" (click)="dp.toggleCalendar()">
       <i class="fa fa-calendar-o"></i>
     </button>
   </div>
+
 </div>
 ```
 
