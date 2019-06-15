@@ -12,11 +12,12 @@ Input box has own style and the __div__ parent element have to be __position: re
   }
 </style>
 
+<!-- add the following snippet inside your template -->
 <div class="input-box-container">
   <input class="input-box" placeholder="Click to select a date" 
     angular-mydatepicker name="mydate" (click)="dp.toggleCalendar()" 
-    [(ngModel)]="model" [options]="myDpOptions"
-    #dp="angular-mydatepicker"/>
+    [(ngModel)]="model" [options]="myDpOptions" 
+    #dp="angular-mydatepicker" (dateChanged)="onDateChanged($event)"/>
 </div>
 ```
 
@@ -34,5 +35,9 @@ export class MyTestApp {
   model: IMyDateModel = null;
 
   constructor() { }
+
+  onDateChanged(event: IMyDateModel): void {
+    // date selected
+  }
 }
 ```
