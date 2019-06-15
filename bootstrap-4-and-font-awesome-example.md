@@ -1,6 +1,6 @@
 This example uses __bootstrap 4__ and __font awesome__ but it is possible use component also without them. 
 
-This code is in action [here](https://kekeh.github.io/angular-mydatepicker/) (first date picker on the page).
+This code is in action [here](https://kekeh.github.io/angular-mydatepicker/) (first datepicker on the page).
 ```html
 <div class="input-group">
   <!-- input box -->
