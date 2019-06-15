@@ -1,3 +1,4 @@
+This example uses __bootstrap 4__ and __font awesome__ but it is possible use component also without them.
 ```html
 <div class="input-group">
   <input class="form-control" name="mydate" placeholder="Select a date" 
