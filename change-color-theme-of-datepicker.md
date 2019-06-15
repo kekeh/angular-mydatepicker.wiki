@@ -52,6 +52,7 @@ export class MyApp {
         .dp1 .myDpTableSingleYear:hover {
             background-color: #add8e6;
         }
+        // add more styles here
       `
       }
         // other options here
