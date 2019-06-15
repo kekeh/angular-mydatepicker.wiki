@@ -28,3 +28,4 @@ Welcome to the __angular-mydatepicker__ wiki. This wiki contains code examples.
 * [own style in input box (no bootstrap)](https://github.com/kekeh/angular-mydatepicker/wiki/Own-style-in-input-box-(no-bootstrap))
 * [initialize date model](https://github.com/kekeh/angular-mydatepicker/wiki/initialize-date-model)
 * [reactive forms (bootstrap 4 and font awesome)](https://github.com/kekeh/angular-mydatepicker/wiki/reactive-forms-(bootstrap-4-and-font-awesome))
+* [inline mode](https://github.com/kekeh/angular-mydatepicker/wiki/inline-mode)
