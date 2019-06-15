@@ -1,6 +1,7 @@
 ```html
-<input class="input-box-style" placeholder="Click to select a date" angular-mydatepicker 
-    name="mydate" (click)="dp.toggleCalendar()" [(ngModel)]="model" [options]="myDpOptions"
+<input class="input-box-style" placeholder="Click to select a date" 
+    angular-mydatepicker name="mydate" (click)="dp.toggleCalendar()" 
+    [(ngModel)]="model" [options]="myDpOptions"
     #dp="angular-mydatepicker"/>
 ```
 
