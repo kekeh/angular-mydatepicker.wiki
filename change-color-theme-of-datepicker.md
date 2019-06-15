@@ -1,4 +1,4 @@
-Put your CSS to __stylesData__ option like below.
+Put your CSS to the __stylesData__ option like below.
 
 This color theme is in action [here](https://kekeh.github.io/angular-mydatepicker/). Select the __Override styles (changes color of some elements)__ option and open the calendar.
 
