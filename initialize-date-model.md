@@ -26,7 +26,11 @@ export class MyTestApp {
   ngOnInit() {
     if (myDateInit) {
         // Initialize to specific date (14.05.2019) with IMyDate object
-        this.model = {isRange: false, singleDate: {date: { year: 2019, month: 5, day: 14 }}};
+        this.model = {isRange: false, singleDate: {date: { 
+                                                            year: 2019, 
+                                                            month: 5, 
+                                                            day: 14 
+                                                          }}};
     }
     else {
         // Initialize to today with javascript date object
