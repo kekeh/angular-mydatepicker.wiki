@@ -2,7 +2,8 @@ This example shows on how to use datepicker in __inline__ mode.
 ```html
 <!-- set input type to hidden it is not visible in inline mode -->
 <input type="hidden" name="mydate" angular-mydatepicker 
-  [(ngModel)]="model" [options]="myDpOptions" (dateChanged)="onDateChanged($event)"/>
+  [(ngModel)]="model" [options]="myDpOptions" 
+  (dateChanged)="onDateChanged($event)"/>
 ```
 
 ```ts
