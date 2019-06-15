@@ -1,4 +1,4 @@
-This example shows on how to initialize date model in single date mode.
+This example shows on how to initialize date model in single date selection mode.
 ```html
 <div class="input-box-container">
   <input class="input-box" placeholder="Click to select a date" 
