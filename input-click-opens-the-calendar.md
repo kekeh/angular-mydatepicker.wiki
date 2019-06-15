@@ -1,4 +1,4 @@
-Input box click opens the calendar. Input box has own defined style. Style of the parent element must have __position: relative__ style.
+Input box click opens the calendar. Input box has own style and the __div__ parent element must have __position: relative__ in order the calendar open the right position.
 ```html
 <style>
   .input-box-container {
