@@ -36,7 +36,6 @@ export class MyTestApp {
     else {
         // Initialize to today with javascript date object
         this.model = {isRange: false, singleDate: {jsDate: new Date()}};
-
     }
   }
 }
