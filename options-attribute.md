@@ -29,6 +29,7 @@ export class MyApp {
         this.myDatePickerOptions = copyOfOptions;
     }
 
+    // get copy of options
     getCopyOfOptions(): IAngularMyDpOptions {
         return JSON.parse(JSON.stringify(this.myDatePickerOptions));
     }
