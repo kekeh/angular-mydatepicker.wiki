@@ -23,7 +23,7 @@ export class MyApp {
         .dp1 .myDpHeaderBtn:focus,
         .dp1 .myDpMonthLabel:focus,
         .dp1 .myDpYearLabel:focus {
-          color: #66afe9;
+            color: #66afe9;
         }
         .dp1 .myDpCurrMonth,
         .dp1 .myDpMonthcell,
