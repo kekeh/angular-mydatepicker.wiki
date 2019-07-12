@@ -46,7 +46,7 @@ export class MyTestApp {
                       };
     }
     else {
-        // Initialize to specific date range with javascript object. 
+        // Initialize to specific date range with a javascript date object. 
         // Begin date = today. End date = today + 3.
         let begin: Date = new Date();
         let end: Date = new Date();
