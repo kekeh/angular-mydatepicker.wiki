@@ -30,3 +30,4 @@ Welcome to the __angular-mydatepicker__ wiki. This wiki contains code examples.
 * [initialize date model (date range mode)](https://github.com/kekeh/angular-mydatepicker/wiki/initialize-date-model-(date-range-mode))
 * [reactive forms (bootstrap 4 and font awesome)](https://github.com/kekeh/angular-mydatepicker/wiki/reactive-forms-(bootstrap-4-and-font-awesome))
 * [inline mode](https://github.com/kekeh/angular-mydatepicker/wiki/inline-mode)
+* [enable only specific dates of every month](https://github.com/kekeh/angular-mydatepicker/wiki/Enable-only-specific-dates-of-every-month)
