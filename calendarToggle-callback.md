@@ -14,7 +14,7 @@ export class MyApp {
     constructor() {}
 
     onCalendarToggle(event: number): void {
-        console.log('onCalendarClosed(): Reason: ', event);
+        console.log('onCalendarToggle(): Reason: ', event);
     }
 }
 ```
