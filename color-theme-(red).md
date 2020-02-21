@@ -1,0 +1,84 @@
+Put your CSS to the __stylesData__ option like below.
+
+This color theme is in action [here](https://kekeh.github.io/angular-mydatepicker/).
+
+```html
+<input angular-mydatepicker [(ngModel)]="model" [options]="myDatePickerOptions" 
+    #dp="angular-mydatepicker">
+```
+
+```ts
+import {IAngularMyDpOptions} from 'angular-mydatepicker';
+
+export class MyApp {
+    myDatePickerOptions: IAngularMyDpOptions = {
+      stylesData: {
+        selector: 'dp1',
+        styles: `
+          .dp1 .myDpIconLeftArrow,
+          .dp1 .myDpIconRightArrow,
+          .dp1 .myDpHeaderBtn {
+              color: #800000;
+           }
+          .dp1 .myDpHeaderBtn:focus,
+          .dp1 .myDpMonthLabel:focus,
+          .dp1 .myDpYearLabel:focus {
+              color: #FF6347;
+           }
+          .dp1 .myDpDaycell:focus,
+          .dp1 .myDpMonthcell:focus,
+          .dp1 .myDpYearcell:focus {
+              box-shadow: inset 0 0 0 1px #FF6347;
+           }
+          .dp1 .myDpCurrMonth,
+          .dp1 .myDpMonthcell,
+          .dp1 .myDpYearcell {
+              color: #800000;
+           }
+          .dp1 .myDpPrevMonth,
+          .dp1 .myDpNextMonth {
+              color: #DB7093;
+           }
+          .dp1 .myDpWeekDayTitle {
+              background-color: #800000;
+              color: #ffffff;
+           }
+          .dp1 .myDpHeaderBtnEnabled:hover,
+          .dp1 .myDpMonthLabel:hover,
+          .dp1 .myDpYearLabel:hover {
+              color: #F08080;
+           }
+          .dp1 .myDpMarkCurrDay, 
+          .dp1 .myDpMarkCurrMonth, 
+          .dp1 .myDpMarkCurrYear {
+              border-bottom: 2px solid #800000;
+           }
+          .dp1 .myDpDisabled {
+              color: #999;
+           }
+          .dp1 .myDpHighlight {
+              color: #008000;
+           }
+          .dp1 .myDpTableSingleDay:hover, 
+          .dp1 .myDpTableSingleMonth:hover, 
+          .dp1 .myDpTableSingleYear:hover {
+              background-color: #F08080;
+           }
+          .dp1 .myDpRangeColor {
+              background-color: #FFB6C1;
+           }
+          .dp1 .myDpSelectedDay,
+          .dp1 .myDpSelectedMonth,
+          .dp1 .myDpSelectedYear {
+              background-color: #CD5C5C;
+             color: #800000;
+           }
+         `
+      }
+        // other options here
+    }
+
+    constructor() {}
+}
+```
+
