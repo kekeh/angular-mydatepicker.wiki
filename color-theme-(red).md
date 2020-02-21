@@ -71,7 +71,7 @@ export class MyApp {
           .dp1 .myDpSelectedMonth,
           .dp1 .myDpSelectedYear {
               background-color: #CD5C5C;
-             color: #800000;
+              color: #800000;
            }
          `
       }
