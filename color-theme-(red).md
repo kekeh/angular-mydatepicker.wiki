@@ -63,16 +63,16 @@ export class MyApp {
           .dp1 .myDpTableSingleDay:hover, 
           .dp1 .myDpTableSingleMonth:hover, 
           .dp1 .myDpTableSingleYear:hover {
-              background-color: #F08080;
+              background-color: #F6B2B2;
               color: #800000;
           }
           .dp1 .myDpRangeColor {
-              background-color: #FFB6C1;
+              background-color: #FFE1E6;
           }
           .dp1 .myDpSelectedDay,
           .dp1 .myDpSelectedMonth,
           .dp1 .myDpSelectedYear {
-              background-color: #CD5C5C;
+              background-color: #E6ADAD;
               color: #800000;
           }
          `
