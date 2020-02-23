@@ -42,6 +42,7 @@ export class MyApp {
           .dp1 .myDpWeekDayTitle {
               background-color: #DAA520;
               color: #444;
+              font-weight: bold;
           }
           .dp1 .myDpHeaderBtnEnabled:hover,
           .dp1 .myDpMonthLabel:hover,
