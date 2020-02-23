@@ -25,6 +25,11 @@ export class MyApp {
            .dp1 .myDpYearLabel:focus {
                color: #66afe9;
             }
+           .dp1 .myDpDaycell:focus,
+           .dp1 .myDpMonthcell:focus,
+           .dp1 .myDpYearcell:focus {
+               box-shadow: inset 0 0 0 1px #66afe9;
+            }
            .dp1 .myDpCurrMonth,
            .dp1 .myDpMonthcell,
            .dp1 .myDpYearcell {
@@ -58,6 +63,14 @@ export class MyApp {
            .dp1 .myDpTableSingleMonth:hover, 
            .dp1 .myDpTableSingleYear:hover {
                background-color: #add8e6;
+            }
+           .dp1 .myDpRangeColor {
+               background-color: #dbeaff;
+            }
+           .dp1 .myDpSelectedDay,
+           .dp1 .myDpSelectedMonth,
+           .dp1 .myDpSelectedYear {
+               background-color: #8EBFFF;
             }
          `
       }
