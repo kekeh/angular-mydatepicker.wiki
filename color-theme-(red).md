@@ -57,12 +57,13 @@ export class MyApp {
               color: #999;
            }
           .dp1 .myDpHighlight {
-              color: #008000;
+              color: #FF4500;
            }
           .dp1 .myDpTableSingleDay:hover, 
           .dp1 .myDpTableSingleMonth:hover, 
           .dp1 .myDpTableSingleYear:hover {
               background-color: #F08080;
+              color: #800000;
            }
           .dp1 .myDpRangeColor {
               background-color: #FFB6C1;
