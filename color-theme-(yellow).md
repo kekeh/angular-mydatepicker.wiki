@@ -60,6 +60,7 @@ export class MyApp {
          .dp1 .myDpTableSingleMonth:hover, 
          .dp1 .myDpTableSingleYear:hover {
               background-color: #F0E68C;
+              color: #DAA520;
          }
          .dp1 .myDpRangeColor {
               background-color: #FFEBCD;
