@@ -30,6 +30,12 @@ export class MyApp {
           .dp1 .myDpYearcell:focus {
               box-shadow: inset 0 0 0 1px #F4A460;
           }
+          .dp1 .myDpSelector:focus {
+              border: 1px solid #FADABF;
+          }
+          .dp1 .myDpSelectorArrow:focus:before {
+              border-bottom-color: #FADABF;
+          }
           .dp1 .myDpCurrMonth,
           .dp1 .myDpMonthcell,
           .dp1 .myDpYearcell {
