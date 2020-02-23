@@ -18,7 +18,7 @@ export class MyApp {
           .dp1 .myDpIconLeftArrow,
           .dp1 .myDpIconRightArrow,
           .dp1 .myDpHeaderBtn {
-              color: #800000;
+              color: #B22222;
            }
           .dp1 .myDpHeaderBtn:focus,
           .dp1 .myDpMonthLabel:focus,
@@ -33,47 +33,48 @@ export class MyApp {
           .dp1 .myDpCurrMonth,
           .dp1 .myDpMonthcell,
           .dp1 .myDpYearcell {
-              color: #800000;
-           }
+              color: #B22222;
+          }
           .dp1 .myDpPrevMonth,
           .dp1 .myDpNextMonth {
-              color: #DB7093;
-           }
+              color: #F08080;
+          }
           .dp1 .myDpWeekDayTitle {
-              background-color: #800000;
+              background-color: #B22222;
               color: #ffffff;
-           }
+              font-weight: bold;
+          }
           .dp1 .myDpHeaderBtnEnabled:hover,
           .dp1 .myDpMonthLabel:hover,
           .dp1 .myDpYearLabel:hover {
               color: #F08080;
-           }
+          }
           .dp1 .myDpMarkCurrDay, 
           .dp1 .myDpMarkCurrMonth, 
           .dp1 .myDpMarkCurrYear {
               border-bottom: 2px solid #800000;
-           }
+          }
           .dp1 .myDpDisabled {
               color: #999;
-           }
+          }
           .dp1 .myDpHighlight {
               color: #FF0000;
-           }
+          }
           .dp1 .myDpTableSingleDay:hover, 
           .dp1 .myDpTableSingleMonth:hover, 
           .dp1 .myDpTableSingleYear:hover {
               background-color: #F08080;
               color: #800000;
-           }
+          }
           .dp1 .myDpRangeColor {
               background-color: #FFB6C1;
-           }
+          }
           .dp1 .myDpSelectedDay,
           .dp1 .myDpSelectedMonth,
           .dp1 .myDpSelectedYear {
               background-color: #CD5C5C;
               color: #800000;
-           }
+          }
          `
       }
         // other options here
