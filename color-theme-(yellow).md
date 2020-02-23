@@ -64,7 +64,7 @@ export class MyApp {
               color: #DAA520;
          }
          .dp1 .myDpRangeColor {
-              background-color: #FFEBCD;
+              background-color: #FFF1DC;
          }
          .dp1 .myDpSelectedDay,
          .dp1 .myDpSelectedMonth,
