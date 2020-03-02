@@ -34,3 +34,4 @@ Welcome to the __angular-mydatepicker__ wiki. This wiki contains code examples.
 * [reactive forms (bootstrap 4 and font awesome)](https://github.com/kekeh/angular-mydatepicker/wiki/reactive-forms-(bootstrap-4-and-font-awesome))
 * [inline mode](https://github.com/kekeh/angular-mydatepicker/wiki/inline-mode)
 * [enable only specific dates of every month](https://github.com/kekeh/angular-mydatepicker/wiki/Enable-only-specific-dates-of-every-month)
+* [calendar animation](https://github.com/kekeh/angular-mydatepicker/wiki/calendar-animation)
