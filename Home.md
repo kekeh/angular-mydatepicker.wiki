@@ -35,3 +35,4 @@ Welcome to the __angular-mydatepicker__ wiki. This wiki contains code examples.
 * [inline mode](https://github.com/kekeh/angular-mydatepicker/wiki/inline-mode)
 * [enable only specific dates of every month](https://github.com/kekeh/angular-mydatepicker/wiki/Enable-only-specific-dates-of-every-month)
 * [calendar animation](https://github.com/kekeh/angular-mydatepicker/wiki/calendar-animation)
+* [define own calendar animation](https://github.com/kekeh/angular-mydatepicker/wiki/define-own-calendar-animation)
