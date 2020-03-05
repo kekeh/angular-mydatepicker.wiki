@@ -60,10 +60,10 @@ export class MyApp {
                color: #228B22;
             }
            .dp1 .myDpCalTable th.myDpWeekDayTitle {
-               border-bottom: 1px solid #8FBC8F;
+               border-bottom: 1px solid #B0D0B0;
             }
            .dp1 .monthYearSelBar {
-               border-bottom: 1px solid #8FBC8F;
+               border-bottom: 1px solid #B0D0B0;
             }
            .dp1 .myDpHeaderBtnEnabled:hover,
            .dp1 .myDpMonthLabel:hover,
