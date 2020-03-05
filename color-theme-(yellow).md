@@ -1,6 +1,7 @@
 Put CSS to the __stylesData__ option like below. You can also create your own color theme based on the template below.
 
 Color themes ready to use:
+* [grey](https://github.com/kekeh/angular-mydatepicker/wiki/color-theme-(grey))
 * [blue](https://github.com/kekeh/angular-mydatepicker/wiki/color-theme-(blue))
 * [green](https://github.com/kekeh/angular-mydatepicker/wiki/color-theme-(green))
 * [red](https://github.com/kekeh/angular-mydatepicker/wiki/color-theme-(red))
@@ -55,9 +56,14 @@ export class MyApp {
               color: #DEB887;
           }
           .dp1 .myDpWeekDayTitle {
-              background-color: #DAA520;
-              color: #666;
-              font-weight: bold;
+              background-color: transparent;
+              color: #DAA520;
+              border-bottom: 1px solid #FADABF;
+              padding-top: 1px;
+              font-size: 12px;
+          }
+          .dp1 .monthYearSelBar {
+              border-bottom: 1px solid #FADABF;
           }
           .dp1 .myDpHeaderBtnEnabled:hover,
           .dp1 .myDpMonthLabel:hover,
