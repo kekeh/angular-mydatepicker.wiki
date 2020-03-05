@@ -58,9 +58,10 @@ export class MyApp {
            .dp1 .myDpWeekDayTitle {
               background-color: transparent;
               color: #6c757d;
+           }
+           .dp1 .myDpCalTable th.myDpWeekDayTitle {
               border-bottom: 1px solid #ddd;
               padding-top: 1px;
-              font-size: 12px;
            }
            .dp1 .monthYearSelBar {
               border-bottom: 1px solid #ddd;
