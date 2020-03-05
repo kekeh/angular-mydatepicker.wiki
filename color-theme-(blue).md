@@ -56,8 +56,15 @@ export class MyApp {
                color: #6495ED;
             }
            .dp1 .myDpWeekDayTitle {
-               background-color: #3855c1;
-               color: #ffffff;
+               background-color: transparent;
+               color: #3855c1;
+            }
+           .dp1 .myDpCalTable th.myDpWeekDayTitle {
+              border-bottom: 1px solid #a9d2f3;
+              padding-top: 1px;
+            }
+           .dp1 .monthYearSelBar {
+              border-bottom: 1px solid #a9d2f3;
             }
            .dp1 .myDpHeaderBtnEnabled:hover,
            .dp1 .myDpMonthLabel:hover,
