@@ -38,7 +38,7 @@ export class MyApp {
                box-shadow: inset 0 0 0 1px #66afe9;
             }
            .dp1 .myDpSelector:focus {
-               border: 1px solid #ADD8E6;
+               box-shadow: -1px 1px 6px 0px #ADD8E6;
             }
            .dp1 .myDpSelectorArrow:focus:before {
                border-bottom-color: #ADD8E6;
