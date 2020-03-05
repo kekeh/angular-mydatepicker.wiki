@@ -61,7 +61,6 @@ export class MyApp {
           }
           .dp1 .myDpCalTable th.myDpWeekDayTitle {
               border-bottom: 1px solid #fad8d8;
-              padding-top: 1px;
           }
           .dp1 .monthYearSelBar {
               border-bottom: 1px solid #fad8d8;
