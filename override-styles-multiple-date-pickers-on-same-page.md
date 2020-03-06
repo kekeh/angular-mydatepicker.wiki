@@ -1,6 +1,6 @@
 Related examples:
 * [override styles single datepicker](https://github.com/kekeh/angular-mydatepicker/wiki/override-styles-single-datepicker)
-* [change color theme of datepicker](https://github.com/kekeh/angular-mydatepicker/wiki/change-color-theme-of-datepicker)
+* [change color theme of datepicker](https://github.com/kekeh/angular-mydatepicker/wiki/color-theme-(grey))
 
 ```html
 <input angular-mydatepicker [(ngModel)]="model1" [options]="myDatePickerOptions1" 
