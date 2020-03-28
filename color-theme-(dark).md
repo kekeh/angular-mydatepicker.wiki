@@ -75,12 +75,6 @@ export class MyApp {
           .dp1 .myDpMarkCurrYear {
             border-bottom: 2px solid #fff;
           }
-          .dp1 .myDpDisabled {
-            color: #999;
-          }
-          .dp1 .myDpHighlight {
-            color: 	#960018;
-          }
           .dp1 .myDpTableSingleDay:hover, 
           .dp1 .myDpTableSingleMonth:hover, 
           .dp1 .myDpTableSingleYear:hover {
@@ -107,6 +101,13 @@ export class MyApp {
           }
           .dp1 .monthYearSelBar {
             background-color: #6c757d;
+          }
+          .dp1 .myDpDisabled {
+            text-decoration: line-through;
+            color: #ffcccc;
+          }
+          .dp1 .myDpHighlight {
+            color: 	#960018;
           }
          `
       }
