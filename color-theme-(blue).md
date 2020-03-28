@@ -6,6 +6,7 @@ Color themes ready to use:
 * [green](https://github.com/kekeh/angular-mydatepicker/wiki/color-theme-(green))
 * [red](https://github.com/kekeh/angular-mydatepicker/wiki/color-theme-(red))
 * [yellow](https://github.com/kekeh/angular-mydatepicker/wiki/color-theme-(yellow))
+* [dark](https://github.com/kekeh/angular-mydatepicker/wiki/color-theme-(dark))
 
 Test above color themes [here](https://kekeh.github.io/angular-mydatepicker#options).
 
