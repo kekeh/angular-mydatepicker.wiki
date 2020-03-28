@@ -27,6 +27,7 @@ Welcome to the __angular-mydatepicker__ wiki. This wiki contains code examples.
 * [color theme (green)](https://github.com/kekeh/angular-mydatepicker/wiki/color-theme-(green))
 * [color theme (red)](https://github.com/kekeh/angular-mydatepicker/wiki/color-theme-(red))
 * [color theme (yellow)](https://github.com/kekeh/angular-mydatepicker/wiki/color-theme-(yellow))
+* [color theme (dark)](https://github.com/kekeh/angular-mydatepicker/wiki/color-theme-(dark))
 * [bootstrap 4 and font awesome example](https://github.com/kekeh/angular-mydatepicker/wiki/bootstrap-4-and-font-awesome-example)
 * [input click opens the calendar](https://github.com/kekeh/angular-mydatepicker/wiki/input-click-opens-the-calendar)
 * [own style in input box (no bootstrap)](https://github.com/kekeh/angular-mydatepicker/wiki/Own-style-in-input-box-(no-bootstrap))
