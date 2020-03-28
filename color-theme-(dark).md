@@ -104,6 +104,7 @@ export class MyApp {
           }
           .dp1 .myDpDisabled {
             color: #ffcccc;
+            opacity: 0.9;
           }
           .dp1 .myDpHighlight {
             color: 	#960018;
