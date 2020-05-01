@@ -62,7 +62,8 @@ export class MyApp {
            }
            .dp1 .myDpHeaderBtnEnabled:hover,
            .dp1 .myDpMonthLabel:hover,
-           .dp1 .myDpYearLabel:hover {
+           .dp1 .myDpYearLabel:hover,
+           .dp1 .myDpFooterBtn:hover {
               color: #212529;
            }
            .dp1 .myDpMarkCurrDay, 
