@@ -60,7 +60,7 @@ export class MyApp {
               background-color: transparent;
               color: #DAA520;
           }
-          .dp1 .monthYearSelBar {
+          .dp1 .myDpMonthYearSelBar {
               border-bottom: 1px solid #FADABF;
           }
           .dp1 .myDpHeaderBtnEnabled:hover,
