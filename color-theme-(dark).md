@@ -99,8 +99,8 @@ export class MyApp {
             font-weight: bold;
             box-shadow: inset 0 0 0 1px #fff;
           }
-          .dp1 .monthYearSelBar,
-          .dp1 .myDpBtnsBar {
+          .dp1 .myDpMonthYearSelBar,
+          .dp1 .myDpFooterBar {
             background-color: #6c757d;
           }
           .dp1 .myDpDisabled {
