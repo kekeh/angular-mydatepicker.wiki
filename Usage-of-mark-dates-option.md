@@ -25,17 +25,17 @@ export class MyApp {
         },
         markDates: [
         {
-            // yoga dates
+            // yoga dates - set background color of td element
             dates: [{day: 1, month: 1, year: 2020}, {day: 5, month: 1, year: 2020}],
             styleClass: 'yogaDates'
         },
         {
-            // karate dates
+            // karate dates - set background color of td element
             dates: [{day: 2, month: 1, year: 2020}, {day: 4, month: 1, year: 2020}],
             styleClass: 'karateDates'
         },
         {
-            // yoga and karate dates
+            // yoga and karate dates - show red triangle and set background
             color: 'red',
             dates: [{day: 3, month: 1, year: 2020}],
             styleClass: 'yogaAndKarateDays'
