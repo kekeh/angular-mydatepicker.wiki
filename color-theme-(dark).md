@@ -100,6 +100,7 @@ export class MyApp {
             font-weight: bold;
             box-shadow: inset 0 0 0 1px #fff;
           }
+          .dp1 .myDpSelector,
           .dp1 .myDpMonthYearSelBar,
           .dp1 .myDpFooterBar {
             background-color: #6c757d;
