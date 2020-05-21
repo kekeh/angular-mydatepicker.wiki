@@ -60,6 +60,7 @@ export class MyApp {
           .dp1 .myDpWeekDayTitle {
               background-color: transparent;
               color: #DAA520;
+              font-weight: bold;
           }
           .dp1 .myDpMonthYearSelBar {
               border-bottom: 1px solid #FADABF;
