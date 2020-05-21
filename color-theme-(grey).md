@@ -60,6 +60,7 @@ export class MyApp {
            .dp1 .myDpWeekDayTitle {
               background-color: transparent;
               color: #6c757d;
+              font-weight: bold;
            }
            .dp1 .myDpHeaderBtnEnabled:hover,
            .dp1 .myDpMonthLabel:hover,
