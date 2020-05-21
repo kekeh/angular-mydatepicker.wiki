@@ -48,6 +48,7 @@ export class MyApp {
           .dp1 .myDpMonthcell,
           .dp1 .myDpYearcell {
               color: #DAA520;
+              font-weight: bold;
           }
           .dp1 .myDpDaycellWeekNbr {
               color: #DAA520;
