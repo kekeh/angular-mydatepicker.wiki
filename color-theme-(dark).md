@@ -106,7 +106,8 @@ export class MyApp {
             background-color: #6c757d;
           }
           .dp1 .myDpDisabled {
-            color: #eee;
+            color: #fff;
+            background: repeating-linear-gradient(-45deg, #6c757d 7px, #d3d3d3 8px, transparent 7px, transparent 14px);
           }
           .dp1 .myDpHighlight {
             color: 	#960018;
