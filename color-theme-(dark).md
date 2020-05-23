@@ -23,9 +23,6 @@ export class MyApp {
       stylesData: {
         selector: 'dp1',
         styles: `
-           .dp1 .myDpSelector {
-              padding: 4px;
-           }
           .dp1 .myDpIconLeftArrow,
           .dp1 .myDpIconRightArrow,
           .dp1 .myDpHeaderBtn {
