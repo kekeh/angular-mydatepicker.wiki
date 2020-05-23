@@ -40,7 +40,7 @@ export class MyApp {
             // yoga and karate dates - show red triangle and set background
             color: 'red',
             dates: [{day: 3, month: 1, year: 2020}],
-            styleClass: 'yogaAndKarateDays'
+            styleClass: 'yogaAndKarateDates'
         }]
         // other options here
     }
