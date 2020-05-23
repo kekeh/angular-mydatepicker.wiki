@@ -11,15 +11,17 @@ export class MyApp {
     myDatePickerOptions: IAngularMyDpOptions = {
         stylesData: {
             styles: `
-                .yogaDays {
+                .yogaDates {
                     background-color: yellow;
                 }
-                .karateDays {
+                .karateDates {
                     background-color: green;
                 } 
-                .yogaAndKarateDays {
+                .yogaAndKarateDates {
                     background: repeating-linear-gradient(-45deg, #ccc 7px, #ccc 8px, 
                                    transparent 7px, transparent 14px);
+                    color: red;
+                    font-weight: bold;  
                 } 
             `
         },
@@ -46,3 +48,4 @@ export class MyApp {
     constructor() {}
 }
 ```
+
