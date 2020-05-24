@@ -48,5 +48,5 @@ export class MyApp {
     constructor() {}
 }
 ```
-#### Above options in calendar
+#### Above options on calendar
 ![](https://github.com/kekeh/angular-mydatepicker/blob/gh-pages/.images/markDates.png)
