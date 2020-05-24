@@ -18,8 +18,8 @@ export class MyApp {
                     background-color: green;
                 } 
                 .yogaAndKarateDates {
-                    background: repeating-linear-gradient(-45deg, #ccc 7px, #ccc 8px, 
-                                   transparent 7px, transparent 14px);
+                    background: repeating-linear-gradient(-45deg, #ccc 7px, 
+                                  #ccc 8px, transparent 7px, transparent 14px);
                     color: red;
                     font-weight: bold;  
                 } 
