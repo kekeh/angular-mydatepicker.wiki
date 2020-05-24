@@ -15,7 +15,7 @@ export class MyApp {
                     background-color: yellow;
                 }
                 .karateDates {
-                    background-color: green;
+                    background-color: lightgreen;
                 } 
                 .yogaAndKarateDates {
                     background: repeating-linear-gradient(-45deg, #ccc 7px, 
