@@ -38,4 +38,4 @@ Welcome to the __angular-mydatepicker__ wiki. This wiki contains code examples.
 * [enable only specific dates of every month](https://github.com/kekeh/angular-mydatepicker/wiki/Enable-only-specific-dates-of-every-month)
 * [calendar animation](https://github.com/kekeh/angular-mydatepicker/wiki/calendar-animation)
 * [define own calendar animation](https://github.com/kekeh/angular-mydatepicker/wiki/define-own-calendar-animation)
-* [Usage of mark dates option](https://github.com/kekeh/angular-mydatepicker/wiki/Usage-of-mark-dates-option)
+* [usage of markDates option](https://github.com/kekeh/angular-mydatepicker/wiki/usage-of-markDates-option)
