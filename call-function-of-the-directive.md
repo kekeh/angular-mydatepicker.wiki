@@ -19,7 +19,7 @@
 ```ts
 import {AngularMyDatePickerDirective, 
         IAngularMyDpOptions, 
-        IMyDateModel} from 'angular-mydatepicker';
+        IMyDateModel, HeaderAction} from 'angular-mydatepicker';
 
 export class MyApp {
     @ViewChild('dp') mydp: AngularMyDatePickerDirective;
@@ -41,6 +41,23 @@ export class MyApp {
     checkDateValidity(): void {
         let valid: boolean = this.mydp.isDateValid();
         console.log('Valid date in the input box: ', valid);
+    }
+
+    // header action examples
+    clickPreviousBtn(): void {
+        this.mydp.headerAction(HeaderAction.PrevBtnClick);
+    }
+
+    clickNextBtn(): void {
+        this.mydp.headerAction(HeaderAction.NextBtnClick);
+    }
+
+    clickMonthBtn(): void {
+        this.mydp.headerAction(HeaderAction.MonthBtnClick);
+    }
+
+    clickYearBtn(): void {
+        this.mydp.headerAction(HeaderAction.YearBtnClick);
     }
 }
 ```
