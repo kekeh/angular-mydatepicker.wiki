@@ -35,18 +35,26 @@ export class MyApp {
 
     // CSS styles
     getDisableOwnStyles(): string {
-       return `
-         .dp1 .disabledDatesRed {
-            background: repeating-linear-gradient(-45deg, red 7px, #ccc 8px, 
-                    transparent 7px, transparent 14px);
-          }
-
-         .dp1 .disabledDatesBlue {
-            background: repeating-linear-gradient(-45deg, blue 7px, #ccc 8px, 
-                    transparent 7px, transparent 14px);
-          }
-       `;
-    }
+      return `
+      .dp1 .yogaDates {
+          background: repeating-linear-gradient(-45deg, red 7px, #ccc 8px, 
+                      transparent 7px, transparent 14px);
+          font-weight: bold;
+          color: green;
+      }
+      .dp1 .karateDates {
+          background: repeating-linear-gradient(-45deg, blue 7px, #ccc 8px, 
+                      transparent 7px, transparent 14px);
+          font-weight: bold;
+          color: green;
+      }
+      .dp1 .yogaAndKarateDates {
+          background: #F08080;
+          font-weight: bold;
+          color: blue;
+      }
+    `;
+  }
 
     // own style dates (10.6.2020 - 15.6.2020)
     getDisableWithOwnStyleDates(): Array<IMyDisabledDates> {
@@ -55,13 +63,16 @@ export class MyApp {
                       {year: 2020, month: 6, day: 10},
                       {year: 2020, month: 6, day: 11},
                       {year: 2020, month: 6, day: 15},
-                    ], styleClass: 'disabledDatesRed'},
+            ], styleClass: 'yogaDates'},
             {dates: [
                       {year: 2020, month: 6, day: 12},
                       {year: 2020, month: 6, day: 13},
                       {year: 2020, month: 6, day: 14},
-                    ], styleClass: 'disabledDatesBlue'}
-           ];
+            ], styleClass: 'karateDates'},
+            {dates: [
+                      {year: 2020, month: 6, day: 16}
+            ], styleClass: 'yogaAndKarateDates'}
+      ];
     }
 
     // default style dates (10.6.2020 - 15.6.2020)
