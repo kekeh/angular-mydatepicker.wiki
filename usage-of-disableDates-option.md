@@ -56,7 +56,7 @@ export class MyApp {
     `;
   }
 
-    // own style dates (10.6.2020 - 15.6.2020)
+    // own style dates (10.6.2020 - 16.6.2020)
     getDisableWithOwnStyleDates(): Array<IMyDisabledDates> {
       return [
             {dates: [
@@ -75,13 +75,14 @@ export class MyApp {
       ];
     }
 
-    // default style dates (10.6.2020 - 15.6.2020)
+    // default style dates (10.6.2020 - 16.6.2020)
     getDisableWithDefaultStyleDates(): Array<IMyDate> {
       return [{year: 2020, month: 6, day: 10},
               {year: 2020, month: 6, day: 11},
               {year: 2020, month: 6, day: 12},
               {year: 2020, month: 6, day: 13},
               {year: 2020, month: 6, day: 14},
+              {year: 2020, month: 6, day: 15},
               {year: 2020, month: 6, day: 15}
              ];
     }
