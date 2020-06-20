@@ -92,6 +92,5 @@ export class MyApp {
 
 }
 ```
-#### Above options on calendar
-![](https://github.com/kekeh/angular-mydatepicker/blob/gh-pages/.images/disableDates.png)
+
 
