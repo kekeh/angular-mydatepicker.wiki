@@ -22,8 +22,9 @@ export class MyApp {
 
     constructor() {}
 
+
+    // calling this method disable dates
     disableDates(): void {
-      // calling this method disable dates
       let copy: IAngularMyDpOptions = this.getCopyOfOptions();
       copy.disableDates = this.disableWithOwnStyle ? 
                         this.getDisableWithOwnStyleDates() 
