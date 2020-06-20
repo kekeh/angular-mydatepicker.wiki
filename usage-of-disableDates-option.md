@@ -85,7 +85,7 @@ export class MyApp {
               {year: 2020, month: 6, day: 13},
               {year: 2020, month: 6, day: 14},
               {year: 2020, month: 6, day: 15},
-              {year: 2020, month: 6, day: 15}
+              {year: 2020, month: 6, day: 16}
              ];
     }
 
