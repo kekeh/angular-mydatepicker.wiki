@@ -42,12 +42,14 @@ export class MyApp {
           font-weight: bold;
           color: green;
       }
+
       .dp1 .karateDates {
           background: repeating-linear-gradient(-45deg, blue 7px, #ccc 8px, 
                       transparent 7px, transparent 14px);
           font-weight: bold;
           color: green;
       }
+
       .dp1 .yogaAndKarateDates {
           background: #F08080;
           font-weight: bold;
