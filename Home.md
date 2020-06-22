@@ -13,7 +13,7 @@ Welcome to the __angular-mydatepicker__ wiki. This wiki contains code examples.
 * [calendarViewChanged](https://github.com/kekeh/angular-mydatepicker/wiki/calendarViewChanged-callback)
 * [calendarToggle](https://github.com/kekeh/angular-mydatepicker/wiki/calendarToggle-callback)
 * [rangeDateSelection](https://github.com/kekeh/angular-mydatepicker/wiki/rangeDateSelection-callback)
-
+* [viewActivated](https://github.com/kekeh/angular-mydatepicker/wiki/viewActivated-callback)
 ## other
 
 * [call function of the directive](https://github.com/kekeh/angular-mydatepicker/wiki/call-function-of-the-directive)
