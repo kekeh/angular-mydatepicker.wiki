@@ -59,7 +59,7 @@ export class MyApp {
             styleClass: 'boxingDates'
          },
          {
-            // yoga and karate dates
+            // yoga and karate dates - red triangle and styles
             color: 'red',
             dates: [{day: 17, month: 6, year: 2020}, {day: 18, month: 6, year: 2020}],
             styleClass: 'yogaAndKarateDates'
