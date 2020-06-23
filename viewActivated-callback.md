@@ -14,7 +14,15 @@ export class MyApp {
     constructor() {}
 
     onViewActivated(event: ActiveView) {
-        console.log('onViewActivated(): event: ', event);
+        if (event === ActiveView.Date) {
+            console.log('onViewActivated(): Date view activated.');
+        }
+        else if (event === ActiveView.Month) {
+            console.log('onViewActivated(): Month view activated.');
+        }
+        else if (event === ActiveView.Year) {
+            console.log('onViewActivated(): Year view activated.');
+        }
     }
 }
 ```
