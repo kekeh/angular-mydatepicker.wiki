@@ -23,6 +23,8 @@ import {IAngularMyDpOptions} from 'angular-mydatepicker';
 
 export class MyApp {
     myDatePickerOptions: IAngularMyDpOptions = {
+      selectorHeight: '300px',
+      selectorWidth: '300px',
       stylesData: {
         selector: 'dp1',
         styles: `
