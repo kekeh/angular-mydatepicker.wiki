@@ -56,6 +56,9 @@ export class MyApp {
            .dp1 .myDpMarkCurrYear {
               border-bottom: 2px solid #191aa5;
            }
+           .dp1 .myDpDisabled {
+              color: #999;
+           }
          `
       }
         // other options here
