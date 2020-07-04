@@ -8,6 +8,9 @@ Color themes ready to use:
 * [yellow](https://github.com/kekeh/angular-mydatepicker/wiki/color-theme-(yellow))
 * [dark](https://github.com/kekeh/angular-mydatepicker/wiki/color-theme-(dark))
 
+Other
+* [bold styles](https://github.com/kekeh/angular-mydatepicker/wiki/bold-styles)
+
 Test above color themes [here](https://kekeh.github.io/angular-mydatepicker#options).
 
 ```html
