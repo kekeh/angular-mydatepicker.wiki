@@ -40,3 +40,4 @@ Welcome to the __angular-mydatepicker__ wiki. This wiki contains code examples.
 * [define own calendar animation](https://github.com/kekeh/angular-mydatepicker/wiki/define-own-calendar-animation)
 * [usage of markDates option](https://github.com/kekeh/angular-mydatepicker/wiki/usage-of-markDates-option)
 * [usage of disableDates option](https://github.com/kekeh/angular-mydatepicker/wiki/usage-of-disableDates-option)
+* [bold styles](https://github.com/kekeh/angular-mydatepicker/wiki/bold-styles)
