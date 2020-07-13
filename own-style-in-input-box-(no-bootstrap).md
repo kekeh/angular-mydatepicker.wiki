@@ -1,4 +1,4 @@
-Input box has own style and the __div__ parent element have to be __position: relative__ style in order the calendar open the right position.
+Input box has an own style and the parent element __div__ have to be __position: relative__ style in order the calendar open the right position.
 ```html
 <style>
   .input-box-container {
