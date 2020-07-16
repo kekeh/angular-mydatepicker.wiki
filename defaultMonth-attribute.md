@@ -27,7 +27,8 @@ export class MyApp {
 
     changeDefaultMonthDynamically(): void {
         this.defaultMonth = {
-            defMonth: '09/2020'
+            defMonth: '09/2020',
+            overrideSelection: true
         };
     }
 }
