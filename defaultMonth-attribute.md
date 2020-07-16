@@ -15,7 +15,8 @@ export class MyApp {
 
     // set default month August of 2019
     defaultMonth: IMyDefaultMonth = {
-        defMonth: '08/2019'
+        defMonth: '08/2019',
+        overrideSelection: false
     };
 
     constructor() {}
