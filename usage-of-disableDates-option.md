@@ -1,3 +1,4 @@
+Example below disable dates defined in the **getDisabledStyles()** method. It is also possible to disable dates by a default style. More information is [here](https://github.com/kekeh/angular-mydatepicker#options-attribute). Check the **disableDates** option.
 ```html
 <input angular-mydatepicker [(ngModel)]="model" [options]="myDatePickerOptions" 
     #dp="angular-mydatepicker">
@@ -8,13 +9,10 @@ import {IAngularMyDpOptions, IMyDisabledDates, IMyDate} from 'angular-mydatepick
 
 export class MyApp {
 
-    // use own styles
-    disableWithOwnStyle: boolean = true;
-
     myDatePickerOptions: IAngularMyDpOptions = {
         stylesData: {
             selector: 'dp1',
-            styles: this.getDisableOwnStyles()
+            styles: this.getDisabledStyles()
         },
         disableDates: []
         // other options here
@@ -24,17 +22,14 @@ export class MyApp {
 
 
     // calling this method disable dates
-    disableDates(): void {
+    disabledDates(): void {
       let copy: IAngularMyDpOptions = this.getCopyOfOptions();
-      copy.disableDates = this.disableWithOwnStyle ? 
-                        this.getDisableWithOwnStyleDates() 
-                          : 
-                        this.getDisableWithDefaultStyleDates();
+      copy.disableDates = this.getDisabledDates();
       this.myDatePickerOptions = copy;
     }
 
     // CSS styles
-    getDisableOwnStyles(): string {
+    getDisabledStyles(): string {
       return `
       .dp1 .yogaDates {
           background: repeating-linear-gradient(-45deg, red 7px, #ccc 8px, 
@@ -59,7 +54,7 @@ export class MyApp {
   }
 
     // own style dates (10.6.2020 - 16.6.2020)
-    getDisableWithOwnStyleDates(): Array<IMyDisabledDates> {
+    getDisabledDates(): Array<IMyDisabledDates> {
       return [
             {dates: [
                       {year: 2020, month: 6, day: 10},
@@ -75,18 +70,6 @@ export class MyApp {
                       {year: 2020, month: 6, day: 16}
             ], styleClass: 'yogaAndKarateDates'}
       ];
-    }
-
-    // default style dates (10.6.2020 - 16.6.2020)
-    getDisableWithDefaultStyleDates(): Array<IMyDate> {
-      return [{year: 2020, month: 6, day: 10},
-              {year: 2020, month: 6, day: 11},
-              {year: 2020, month: 6, day: 12},
-              {year: 2020, month: 6, day: 13},
-              {year: 2020, month: 6, day: 14},
-              {year: 2020, month: 6, day: 15},
-              {year: 2020, month: 6, day: 16}
-             ];
     }
 
     getCopyOfOptions(): IAngularMyDpOptions {
