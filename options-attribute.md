@@ -1,3 +1,5 @@
+Change value of option dynamically.
+
 ```html
 <input angular-mydatepicker [(ngModel)]="model" [options]="myDatePickerOptions" 
     #dp="angular-mydatepicker">
