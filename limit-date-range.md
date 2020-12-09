@@ -29,6 +29,7 @@ export class MyApp {
     let {isBegin, date, jsDate} = event;
 
     let options: IAngularMyDpOptions = this.getCopyOfOptions();
+
     if(isBegin) {
         // start date selection - set disable since (selected date + 7 days)
         this.ngxdp.writeValue({
@@ -70,6 +71,11 @@ export class MyApp {
           overrideSelection: false
         };
     }
+  }
+
+  // get copy of options
+  getCopyOfOptions(): IAngularMyDpOptions {
+      return JSON.parse(JSON.stringify(this.myDatePickerOptions));
   }
 }
 ```
