@@ -73,3 +73,5 @@ export class MyApp {
   }
 }
 ```
+
+![](https://github.com/kekeh/angular-mydatepicker/blob/gh-pages/.images/limitDateRange.gif)
