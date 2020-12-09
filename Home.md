@@ -42,3 +42,4 @@ Welcome to the __angular-mydatepicker__ wiki. This wiki contains code examples.
 * [usage of markDates option](https://github.com/kekeh/angular-mydatepicker/wiki/usage-of-markDates-option)
 * [usage of disableDates option](https://github.com/kekeh/angular-mydatepicker/wiki/usage-of-disableDates-option)
 * [bold styles](https://github.com/kekeh/angular-mydatepicker/wiki/bold-styles)
+* [limit date range](https://github.com/kekeh/angular-mydatepicker/wiki/limit-date-range)
