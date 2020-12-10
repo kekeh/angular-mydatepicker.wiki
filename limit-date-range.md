@@ -41,7 +41,7 @@ export class MyApp {
           }
         });
 
-        this.ngxdp.setHostValue("");
+        this.ngxdp.setHostValue('');
 
         let d = new Date(jsDate.getTime());
         d.setDate(d.getDate() + 7);
