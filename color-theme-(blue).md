@@ -1,4 +1,4 @@
-Put CSS to the __stylesData__ option like below. It is also possible to create a new color theme based on the template below. Change any style defeined [here](https://github.com/kekeh/angular-mydatepicker/blob/master/projects/angular-mydatepicker/src/lib/css/angular-mydatepicker.style.css).
+Put CSS to the __stylesData__ option like below. It is also possible to create a new color theme based on the template below. Change any style defined [here](https://github.com/kekeh/angular-mydatepicker/blob/master/projects/angular-mydatepicker/src/lib/css/angular-mydatepicker.style.css).
 
 Color themes:
 * [grey](https://github.com/kekeh/angular-mydatepicker/wiki/color-theme-(grey))
@@ -11,7 +11,7 @@ Color themes:
 Other
 * [bold styles](https://github.com/kekeh/angular-mydatepicker/wiki/bold-styles)
 
-Test above color themes [here](https://kekeh.github.io/angular-mydatepicker#options).
+Try above color themes [here](https://kekeh.github.io/angular-mydatepicker#options).
 
 ```html
 <input angular-mydatepicker [(ngModel)]="model" [options]="myDatePickerOptions" 
